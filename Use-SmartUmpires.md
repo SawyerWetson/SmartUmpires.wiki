@@ -1,0 +1,3 @@
+Step 1. To Use SmartUmpires: All Expectations must be met in the [Installation](Installation) and [Getting Started Page](Getting-Started)
+
+Step 2. Start the Flask server, To do so open _Windows Power Shell_, or the  _CMD_ and type `cd SmartUmpires`, then type `cd ui/webapp`, finally type `python app.py`. Then copy the _running on http://127.0.0.1:5000_ and paste this into a web browser, then a "SmartUmpires StrikeZone" panel web page should show up. Click the "Run Strikezone button, and if python is installed a window prompting you to "Enter Batter's height" should appear, the response should be between 48 and 90 inches to calibrate the strike zone to the batter's height. And then, the Strike zone is working!
