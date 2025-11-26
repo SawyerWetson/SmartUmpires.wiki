@@ -6,4 +6,6 @@ Installing SmartUmpires Is easy as well, all you have to do is make sure to have
 
 3. Install the source code: https://github.com/SawyerWetson/SmartUmpires/releases/tag/v1.0.0
 
+4.(Optional) Clone the system to your device: `git clone https://github.com/SawyerWetson/SmartUmpires.git`
+
 And that is all you need to do to install SmartUmpires!!
