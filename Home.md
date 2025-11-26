@@ -10,5 +10,3 @@ Here Are the Links to the Pages
 
 [Use SmartUmpires](Use-SmartUmpires)
 
-[Compatibility](Compatibility)
-
